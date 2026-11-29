@@ -57,22 +57,254 @@ int main(){
 //     else {printf("%d\n", arry[i]);
 // }
 // }
-int n,m; 
-printf("ENTER NO OF COLUMN : - ");
-scanf("%d", &n);
-printf("ENTER NO OF row : - ");
-scanf("%d",&m);
-for(int i =1 ; i<=m ; i++){
+// int n,m; 
+// printf("ENTER NO OF COLUMN : - ");
+// scanf("%d", &n);
+// printf("ENTER NO OF row : - ");
+// scanf("%d",&m);
+// for(int i =1 ; i<=m ; i++){
       
-    for(int j = 1 ; j <=n; j++){
-        if(n||m || i == j) printf("*");
-        else printf( " ");
-    }
-    printf("\n");
-}
+//     for(int j = 1 ; j <=n; j++){
+//         if(i == m||j == n||i==1||j==1 ) printf("*");
+//         else printf(" ");
+//     }
+//     printf("\n");
+// }
+
+// int marks[5] = {1,2,4,6,7};
+// int sum = 0 , product = 1;
+
+// for(int i = 0 ; i<5 ; i++){
+//     sum = sum + marks[i];
+//     product =  product*marks[i];
+// }
+// printf("%d\n",sum);
+// printf("%d",product);
+
+// int size ;
+// printf("How many student in your class ");
+// scanf("%d",&size);
+
+// int marks[size];
+// int sum = 0 ;
 
 
+// for(int i = 0 ; i<size ; i++ ){
+//     printf("enter a number of first student : - ");
+//     scanf("%d",&marks[i]);
+
+//     sum = sum + marks[i];
+
+// }
+// printf("%d",sum);
+// int max = -1 ;
+// int marks[5] = {3,35,22,44,90};
+
+// for(int i = 0; i<5 ; i++){
+//     if(max<marks[i]) max = marks[i] ; 
+
+// }
+// printf("%d",max);
+
+
+// int marks[5] = {3,35,22,44,9};
+// int max = marks[0];
+// for(int i = 0; i<5 ; i++){
+//     if(max<marks[i]) max = marks[i] ; 
+
+// }
+// printf("%d",max);
+
+// int marks[5] = {33,35,22,44,9};
+// int max = marks[0];
+// for(int i = 0; i<5 ; i++){
+//     if(max>marks[i]) max = marks[i] ; 
+
+// }
+// printf("%d",max);
+
+// int arry[8] = {4,9,7,6,2,1,3,5};
+
+// for(int i = 0 ; i <8 ; i++){                     solve this question
+//     int a = 2*i ; 
+//    if(a<8){ printf("%d\t",a);
+//    arry[a] = arry[a]*2 ; 
+//     printf("%d",arry[a]);
+//    }
+// }
+// int n,m; 
+// printf("ENTER NO OF COLUMN : - ");
+// scanf("%d", &n);
+// //printf("ENTER NO OF row : - ");
+// //scanf("%d",&m);
+// for(int i =0 ; i<(n+1)/2 ; i++){
+                                                                   //    diamond pattern 
+//     for(int j = 1 ; j <=n; j++){
+//         if(i >= (n+1)/2 - i && i <= (n+1)/2 + i || j >= (n+1)/2 - i && j <= (n+1)/2 + i) printf("*");
+//         else printf(" ");
+//     }
+//     printf("\n");
+// }
+// // for(int i = (n+1)/2 ;i >= 0 ; i--){
+      
+// //     for(int j = n ; j >= 1; j--){
+// //         if(i >= (n+1)/2 - i && i <= (n+1)/2 + i || j >= (n+1)/2 - i && j <= (n+1)/2 + i) printf("*");
+// //         else printf(" ");
+// //     }
+// //     printf("\n");
+// // }
+//  int arry[8] = {4,9,7,6,2,1,3,5};
+
+// // for(int i = 0 ; i <8 ; i++){
+// //     int a = 2*i ;
+// //   if(a < 8 ){
+// //  printf("%d\t",a);
+// //   arry[a] = arry[a]*2 ;
+// //  printf("%d\n", arry[a]) ;                   ////long method 
+                                                      // short method with the help of not equal to 
+// //  }
+//  for(int i = 0 ; i <8 ; i++){
+//     int a = 2*i + 1 ;
+//   if(a < 8 ){
+//  printf("%d",a);
+//   arry[a] = arry[a] + 10 ;
+//  printf("%d", arry[a]) ;
+//  }
+  
+// }
+//  int arry[8] = {2, 5,8,6,7,9,4,3,} ;
+//  int n , count = 0 ; 
+//  printf("Enter a no ");
+//  scanf("%d",&n);
+
+//  for(int i = 0 ; i<8 ; i++){
+
+//     if(arry[i] > n ){ count++ ; 
+//     printf("%d\n",arry[i]);}
+
+
+//  }
+// printf("%d\n",count);
+
+//  int arry[8] = {2, 5,8,6,7,9,4,3,} ;
+//  int sumeven = 0 , sumodd = 0 , difference; 
+// for(int i = 0 ; i < 8 ; i++){
+//     if(i%2 == 0 ){ 
+        
+//         sumeven = sumeven  + arry[i] ; 
+        
+//        // printf("%d",i);
+//         }
+
+//     else { 
+//          sumodd= sumodd + arry[i] ; 
+//        // printf("%d",i);}
+// }
+// }
+
+// difference = sumeven - sumodd ;
+// printf("%d\n",sumeven);
+// printf("%d\n",sumodd);
+// printf("%d\n",difference);
+
+// int arry[8] = {2, 5,8,2,7,2,4,3,} ;
+
+// //a = arry[0] ;  comparing one element with other 
+// for(int i = 0 ; i < 8 ; i++){
+//     int a  = arry[i];
+//     int count = 0 ;                         // finding pair of element 
+//     for(int j  = 0 ; j < 8 ; j++){
+//     if(a == arry[j]) count++ ; 
+// }
+// printf("%d\n",count);
+// }
+
+// int arry[8] = {2, 5,8,2,7,2,4,3} ;
+// int n ; 
+// printf("enter a number : - ");
+// scanf("%d",&n);
+// //a = arry[0] ;  comparing one element with other 
+// for(int i = 0 ; i < 8 ; i++){
+//    // int a  = arry[i];
+//     int count = 0 ;                         // finding pair of element 
+//     for(int j  = 0 ; j < 8 ; j++){
+//     if(n == arry[i] + arry[j]) count++ ; 
+// }
+// printf("%d\n",count);
+// }
+
+// int arry[8] = {2, 5,8,2,7,2,4,3} ;
+// int n, sum = 0 ; 
+// printf("enter a number : - ");
+// scanf("%d",&n);
+// //a = arry[0] ;  comparing one element with other 
+// for(int i = 0 ; i < 8 ; i++){
+//    // int a  = arry[i];
+//     int count = 0 ;                         // finding pair of element 
+//     for(int j  = 0 ; j < 8 ; j++){
+//     if(n == arry[i] + arry[j]){ count++ ; 
+//     printf("%d,%d",arry[i],arry[j]);}
+// }
+// sum+=count ; 
+// printf("%d\n",count);
+
+// }
+// printf("%d\n",sum);
+
+// int arry[8] = {2, 5,8,9,7,8,4,3} ;
+// int n, sum = 0 ; 
+// printf("enter a number : - ");
+// scanf("%d",&n);
+// //a = arry[0] ;  comparing one element with other 
+// for(int i = 0 ; i < 8 ; i++){
+//    // int a  = arry[i];
+//     int count = 0 ;                         // finding pair of element 
+//     for(int j  = i ; j < 8 ; j++){
+//     if(n == arry[i] + arry[j]){ count++ ; 
+//    printf("(%d,%d)\n",arry[i],arry[j]);
+//    }
+// }
+// sum+=count ; 
+// //printf("%d\n",count);
+
+// }
+// printf("%d\n",sum);
+// int arry[8] = {1,2,3,4,5,6,7,8} ;
+// int n, count = 0 ; 
+// printf("enter a number : - ");
+// scanf("%d",&n);
+// //a = arry[0] ;  comparing one element with other 
+// for(int i = 0 ; i < 8 ; i++){
+//    // int a  = arry[i];
+//    // int count = 0 ;                         // finding pair of element 
+//     for(int j  = i+1 ; j < 8 ; j++){
+//         for(int k = j+ 1; k < 8 ; k++){
+//     if(n == arry[i] + arry[j] + arry[k]){ count++ ; 
+//    printf("(%d,%d,%d)\n",arry[i],arry[j],arry[k]); }
+//    }
+// }
+// //sum+=count ; 
+// //printf("%d\n",count);
+
+// }
+// printf("%d\n",count);
+
+// int arry[9] = { 12,53,35,4,6,36,52,46,33};
+// int max ,smax;
+// max = arry[0];
+// smax = arry[0];
+// for(int i = 0 ; i< 9 ; i++){
+// if(max<arry[i]) 
+// max = arry[i];
+// }
+// for(int i = 0 ; i< 9 ; i++){
+// if(arry[i] != max && smax<arry[i]) 
+// smax = arry[i];
+// }
+// printf("%d\n",max);
+// printf("%d\n",smax);
 
 return 0 ; 
+ 
 }
 
