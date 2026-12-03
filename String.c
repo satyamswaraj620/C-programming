@@ -35,18 +35,31 @@ int main(){
 // puts("hello SA") ;    // puts behave like a printf . puts only for string 
 
 
-char str[40];
-puts("Enter your name ");
-scanf("%s",str); // this only take first word  if you use space it doesnt consider . like intput satyam swaraj  output satyam 
-                  // after space it doesnt read 
-printf("%s",str);
+// char str[40];
+// puts("Enter your name ");
+// //scanf("%s",str); // this only take first word  if you use space it doesnt consider . like intput satyam swaraj  output satyam  // after space it doesnt read 
+//    //scanf("%[^\n]s",str ) ;              // this help to print whole sentence 
+// printf("%s",str);
 
+// gets(str) ;
+// puts(str);    // automatically give \n 
 
+// char name[20];
+// gets(name);
+// int count = 0 ;
+// for(int i = 0 ; name[i] != '\0' ; i++){
+//    count++ ; // printf("%c",name[i]);
+// }
+// printf("%d",count);
 
-
-
-
-
+// // char name[20];
+// // gets(name);
+// // int count = 0 ;
+// for(int j = count ; j>=0   ; j--){
+//   // count++ ;
+//     printf("%c",name[j]);
+// }
+// //printf("%d",count);
     return 0 ;
 
 }

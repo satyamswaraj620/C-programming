@@ -1,5 +1,6 @@
 //ARRAY 
-#include<stdio.h>
+ #include<stdio.h>
+ #include<stdbool.h>
 int main(){
  // int arr[5] ; // its create 5 integer datatypes whose name start with arr[0],arr[1]...arr[4]
 //  int size = 10 , a[size]; we can also declare arry like this 
@@ -204,7 +205,7 @@ int main(){
 
 // difference = sumeven - sumodd ;
 // printf("%d\n",sumeven);
-// printf("%d\n",sumodd);
+// printf("%d\n",sumodd);-------------------
 // printf("%d\n",difference);
 
 // int arry[8] = {2, 5,8,2,7,2,4,3,} ;
@@ -304,7 +305,149 @@ int main(){
 // printf("%d\n",max);
 // printf("%d\n",smax);
 
-return 0 ; 
+// int arr[7] = {1,2,3,4,4,2,1};
+// int max = -1 ; // sabse chhota number fd
+// int smax = -1 ; // vs code not taking INT_MIN , temproliy im using -1
+// for(int i = 0 ; i<=6;i++){
+//     if(max<arr[i]){
+//         max = arr[i];
+//     }
+// }
+// max = -4 ;
+// for(int i = 0 ; <=6 ; i++){
+//     if(arr[i]!= max && smax<arr[i]){
+//         smax = arr[i];
+//     }
+// }  
+// for(int i = 0 ; i<=6;i++){
+//     if(max<arr[i]){
+//         smax = max ; //smax is now previous max 
+        
+//         max = arr[i]; // max is now a new max 
+//     }
+//     else if(smax<arr[i] && max != arr[i]){ // max> arr[i]
+// smax = arr[i];
+//     }
+// }
+
+// printf("%d", smax);
+
+// int no[5] = {1,2,3,4,5};                // reverse the give no 
+// for(int i = 4 ; i >=0 ; i--){
+// printf("%d",no[i]);
+
+// }
+
+// int no[6] = {1,2,3,4,5,6};
+// int rev[6] ; 
+// for(int i = 0; i<6 ; i++){
+//     // for(int j = 5-i ; j >0  ; j--){
+//      rev[i] = no[5-i]  ;
+//     //printf("%d",rev[i]);
+// //    }
+//    printf("%d",rev[i]);
+//    printf("\n");
+// }
+ 
+// for(int j = 5 ; j >= 0 ; j--){
+//     printf("%d",rev[j]);
+// }
+// int no[6] = {1,2,3,4,5,6};
+// int rev[6] ; 
+// for(int i = 0; i<6 ; i++){
+//  rev[i] = no[i];
+// }
+// for(int j = 0 ; j<6 ; j++){
+//     no[j] = rev[5-j] ;
+//    // printf("%d",no[j]);
+// }
+// for(int k = 0 ; k<6 ; k++){
+// printf("%d",no[k]); 
+// }
+// int no[6] = {1,2,3,4,5,6};
+// for(int i = 0 ,j=5; i<j; i++,j--){
+//  int temp = no[i] ; 
+//  no[i] = no[j] ;
+//  no[j] = temp ;
+
+// }
+// for(int i = 0 ; i< 6 ; i++){
+//     printf("%d" , no[i]);
+// }
+// int no[6] = {1,2,3,4,5,6};
+// for(int i = 1 ,j=4; j>i; i++,j--){
+//  int temp = no[i] ; 
+//  no[i] = no[j] ;
+//  no[j] = temp ;
+
+// }
+// for(int i = 0 ; i< 6 ; i++){
+//     printf("%d" , no[i]);
+// }
+
+// void reverse(int arry[],int si , int ei){
+//     for(int i = si , j = ei ; i<j ; i++, j--){
+//         int temp = arry[i] ; 
+//         arry[i] = arry[j];
+//         arry[j] =  temp ;
+
+//     }
+//     return;
+// }
+
+
+// int main(){
+    
+//     int arry[7] = {1,2,3,4,5,6,7};
+//     reverse( arry ,0 , 6);
+//     reverse(arry , 0,2);
+//     reverse(arry,3,6);
+//     for(int i = 0 ; i< 7 ; i++){
+//         printf("%d",arry[i]);
+//     }
+
+// void reverse(int arry[],int si , int ei){
+//     for(int i = si , j = ei ; i<j ; i++, j--){
+//         int temp = arry[i] ; 
+//         arry[i] = arry[j];
+//         arry[j] =  temp ;
+
+//     }
+//     return;
+// }
+
+
+// int main(){
+//     int k ;
+//     printf("how many no  you want to rotate : -");
+//     scanf("%d",&k);
+//      k =k%7 ;
+//     int arry[7] = {1,2,3,4,5,6,7};
+//     reverse( arry ,0 , 6);
+//     reverse(arry , 0,k-1);
+//     reverse(arry,k,6);
+//     for(int i = 0 ; i< 7 ; i++){
+//         printf("%d",arry[i]);
+//     }
+
+// int arr[6] = {53,35,60,57,36,66};
+// int no = 6;
+// bool flag = false ;
+// int ind ;                             // LINEAR SEARCHING
+// for(int i = 0 ; i<6 ; i++){
+//     if(no == arr[i]) 
+//     flag = true ;                                   
+//     ind = i ;
+// }
+// if(flag == false){
+//     printf("%d is not present in arry",no);
+// }
+// else{
+//      printf("%d is present in arry and index is %d",no,ind);
+// }
+
+return 0 ;
  
 }
 
+ 
