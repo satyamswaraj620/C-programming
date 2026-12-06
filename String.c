@@ -60,6 +60,41 @@ int main(){
 //     printf("%c",name[j]);
 // }
 // //printf("%d",count);
+
+
+// char name[20] ; 
+// int count = 0 ;
+// puts("Enter your name ");
+// gets(name);
+// puts(name);
+// for(int i = 0 ; name[i] != '\0' ; i++){
+//     count++ ; 
+
+// }
+// printf("%d\n",count);
+// for(int i = 0 , j = count - 1 ; i<j ; i++,j--){
+//     char temp = name[i];
+//     name[i] = name[j];
+//     name[j] = temp ;
+// }
+// puts(name) ;
+// for(int i = 0 ; i<=count ; i++){
+//     printf("%c",name[i]);
+// }
+
+// int a = 53 ; 
+// int *ptr = &a ;
+// printf("%p",*ptr) ;
+
+// char name[] = "Satyam swaraj" ;
+
+// char *p = name ;
+
+
+// printf("%p" , *p );
+
+
+
     return 0 ;
 
 }

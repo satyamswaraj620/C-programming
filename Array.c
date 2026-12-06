@@ -446,6 +446,17 @@ int main(){
 //      printf("%d is present in arry and index is %d",no,ind);
 // }
 
+int arry[9] = {1,2,3,4,5,6,9,8,10};
+int sum = 0 ; 
+int n = 10 ; 
+int summ = n*(n+1)/2 ;
+for(int i = 0 ; i <=8 ; i++){
+    sum = sum + arry[i] ;
+
+}
+printf("%d\n",summ );
+printf("%d\n", summ-sum);
+
 return 0 ;
  
 }
