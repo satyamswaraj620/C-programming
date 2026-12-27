@@ -1,20 +1,23 @@
 #include <stdio.h>
 
-// int main()
-// {
-//     
-//     int a = 19 ;
+int main()
+{
+    
+    int a = 19 ;
+    for(int i=1;i<=2;i++)
+    printf("%d",i);
     //     int *ptr = &a ;   //  * = value of address
 
-    //     int aa = *ptr  ;// & = address of
+    //     int b = *ptr  ;// & = address of
 
-    //     printf("%d\n",aa);
+    //     printf("%d\n",b);
 
-    //     printf("%p\n",&aa);
+    //     printf("%p\n",&b);
     //       printf("%p\n",&ptr);
     //         printf("%p\n",&a);
     //           printf("%p\n",ptr);
-    //   printf("%p\n",&aa);
+    //   printf("%p\n",&b);
+    }
 
     // int a ;
     // int *ptr ;
@@ -52,22 +55,22 @@
 
 
 
-    void swap(int a , int b);
+//     void swap(int a , int b);
 
-    int main(){
+//     int main(){
 
-        int a ,b ;
-        printf("enter 1st number ");
-        scanf("%d",&a);
-        printf("enter second no ");
-        scanf("%d",&b);
+//         int a ,b ;
+//         printf("enter 1st number ");
+//         scanf("%d",&a);
+//         printf("enter second no ");
+//         scanf("%d",&b);
 
-        swap(a,b);
-    return 0;
-}
+//         swap(a,b);
+//     return 0;
+// }
 
-void swap(int a , int b){
-  int   x = b ;
-   int  y = a ;
-    printf( "a = %d  ,b = % d ", x,y );
-}
+// void swap(int a , int b){
+//   int   x = b ;
+//    int  y = a ;
+//     printf( "a = %d  ,b = % d ", x,y );
+// }
