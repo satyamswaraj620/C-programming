@@ -68,70 +68,77 @@
 // }
 
 
-// #include<stdio.h>
-// int main(){
-//     int a , b ;
-//     char c ;
-//     printf("Enter two number : - " );
-//     scanf("%d%d",&a,&b);
-//     printf("What do you want to do + - * / ");
-//     scanf("%c",&c);
-//     switch(c){
-//         case '+':
-//         printf("%d",a+b);
-//         break;
+#include<stdio.h>
+int main(){
+    int a , b ;
+    char c ;
+    printf("Enter two number : - " );
+    scanf("%d%d",&a,&b);
+    printf("What do you want to do + - * / ");
+    scanf(" %c",&c);
+    switch(c){
+        case '+':
+        printf("%d",a+b);
+        break;
 
-//         case '-':
-//         printf("%d",a-b);
-//         break;
+        case '-':
+        printf("%d",a-b);
+        break;
 
-//         case '*':
-//       printf("%d",a*b);
-//       break;  
-//        case '/':
-//       printf("%d",a/b);
-//       break; 
-//     }
-//     return 0;
-// }
+        case '*':
+      printf("%d",a*b);
+      break;  
+       case '/':
+       if( b != 0){
+      printf("%f",(float)a/b);}
+      else{
+        printf("not possible");
 
-
-#include <stdio.h>
-#include <stdlib.h>
-
-int main()
-{
-    int *ptr;
-    int i;
-
-    // Allocate memory for 5 integers
-    ptr = (int*)malloc(5 * sizeof(int));
-
-    // Check memory allocation
-    if (ptr == NULL)
-    {
-        printf("Memory not allocated");
-        return 1;
+      }
+      break; 
+      default:
+      printf("Invalid oprater ");
     }
-
-    // Take input
-    printf("Enter 5 numbers:\n");
-
-    for (i = 0; i < 5; i++)
-    {
-        scanf("%d", &ptr[i]);
-    }
-
-    // Display numbers
-    printf("Your numbers are:\n");
-
-    for (i = 0; i < 5; i++)
-    {
-        printf("%d ", ptr[i]);
-    }
-
-    // Release memory
-    free(ptr);
-
     return 0;
 }
+
+
+// #include <stdio.h>
+// #include <stdlib.h>
+
+// int main()
+// {
+//     int *ptr;
+//     int i;
+
+//     // Allocate memory for 5 integers
+//     ptr = (int*)malloc(5 * sizeof(int));
+
+//     // Check memory allocation
+//     if (ptr == NULL)
+//     {
+//         printf("Memory not allocated");
+//         return 1;
+//     }
+
+//     // Take input
+//     printf("Enter 5 numbers:\n");
+
+//     for (i = 0; i < 5; i++)
+//     {
+//         scanf("%d", &ptr[i]);
+//     }
+
+//     // Display numbers
+//     printf("Your numbers are:\n");
+
+//     for (i = 0; i < 5; i++)
+//     {
+//         printf("%d ", ptr[i]);
+//     }
+
+//     // Release memory
+//     free(ptr);
+
+//     return 0;
+// }

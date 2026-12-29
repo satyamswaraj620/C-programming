@@ -1,5 +1,5 @@
- #include <stdio.h>
- int main()
+//  #include <stdio.h>
+//  int main()
 // {
 //     int n=145;
     
@@ -58,17 +58,24 @@
 // }
 
 
-int n ;
-printf("Enter  a no ");
-scanf("enter a no");
-int rev,temp=n;
+// int n ;
+// printf("Enter  a no ");
+// scanf("enter a no");
+// int rev,temp=n;
  
-while(n!=0)
-{
-    temp=n%10;
-    rev=(rev*10)+temp;
-    temp/=10;
-}
+// while(n!=0)
+// {
+//     temp=n%10;
+//     rev=(rev*10)+temp;
+//     temp/=10;
+// }
 
-if (rev=n)
-printf("")
+// if (rev=n)
+// printf("")
+#include<stdio.h>
+int main() 
+{
+    auto int a   ;
+    printf("%d",a);
+    return 0 ;
+}
