@@ -142,3 +142,8 @@ int main(){
 
 //     return 0;
 // }
+// Release memory
+//     free(ptr);
+
+//     return 0;
+// }
